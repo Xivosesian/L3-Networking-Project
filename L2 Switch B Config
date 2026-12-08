@@ -1,7 +1,7 @@
 Current configuration : 6257 bytes
 !
-! Last configuration change at 17:29:20 CST Wed Dec 2 2026 by cynthia
-! NVRAM config last updated at 17:29:29 CST Wed Dec 2 2026 by cynthia
+! Last configuration change at 17:29:20 CST Wed Dec 2 2026 by 
+! NVRAM config last updated at 17:29:29 CST Wed Dec 2 2026 by 
 !
 version 15.0
 no service pad
@@ -18,7 +18,7 @@ boot-end-marker
 logging buffered 64000 informational
 enable secret 9 $9$4IyHKXQgqhvBRH$dIHIB.QgUyoCljFZgpvbFfvx26yUfbgofkU3ZX..qrA
 !
-username cynthia privilege 15 secret 9 $9$N8f114iTwzf.qI$uPKBu9zM8NEB4pKr4tdt0.LKllvkORjEZW9RTfxsk4o
+username  privilege 15 secret 9 $9$N8f114iTwzf.qI$uPKBu9zM8NEB4pKr4tdt0.LKllvkORjEZW9RTfxsk4o
 aaa new-model
 !
 !
