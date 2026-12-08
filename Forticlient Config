@@ -1,4 +1,4 @@
-#config-version=FG200D-6.0.18-FW-build0549-240220:opmode=0:vdom=0:user=cynthia
+#config-version=FG200D-6.0.18-FW-build0549-240220:opmode=0:vdom=0:user=
 #conf_file_ver=213863601586773
 #buildno=0549
 #global_vdom=1
@@ -168,7 +168,7 @@ config system custom-language
     next
 end
 config system admin
-    edit "cynthia"
+    edit ""
         set trusthost1 10.42.20.0 255.255.255.0
         set accprofile "super_admin"
         set vdom "root"
