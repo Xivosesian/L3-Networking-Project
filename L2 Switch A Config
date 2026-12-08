@@ -1,7 +1,7 @@
 Current configuration : 6550 bytes
 !
-! Last configuration change at 17:28:27 CST Wed Dec 2 2026 by cynthia
-! NVRAM config last updated at 17:28:29 CST Wed Dec 2 2026 by cynthia
+! Last configuration change at 17:28:27 CST Wed Dec 2 2026 by 
+! NVRAM config last updated at 17:28:29 CST Wed Dec 2 2026 by 
 !
 version 15.0
 no service pad
@@ -18,7 +18,7 @@ boot-end-marker
 logging buffered 64000 informational
 enable secret 9 $9$34sQb78oH2qC/H$ZyEzpCTZ80qF01a.J55c35Fc/e399viSufpZryUQY1w
 !
-username cynthia privilege 15 secret 9 $9$TiRK1qK82/Trx3$OeXQozDzct21Qrawm5adJK4/3.Pezgs9BvnmV4nuYg2
+username privilege 15 secret 9 $9$TiRK1qK82/Trx3$OeXQozDzct21Qrawm5adJK4/3.Pezgs9BvnmV4nuYg2
 aaa new-model
 !
 !
@@ -323,8 +323,8 @@ Building configuration...
 
 Current configuration : 6550 bytes
 !
-! Last configuration change at 17:28:27 CST Wed Dec 2 2026 by cynthia
-! NVRAM config last updated at 17:28:29 CST Wed Dec 2 2026 by cynthia
+! Last configuration change at 17:28:27 CST Wed Dec 2 2026 by 
+! NVRAM config last updated at 17:28:29 CST Wed Dec 2 2026 by 
 !
 version 15.0
 no service pad
@@ -341,7 +341,7 @@ boot-end-marker
 logging buffered 64000 informational
 enable secret 9 $9$34sQb78oH2qC/H$ZyEzpCTZ80qF01a.J55c35Fc/e399viSufpZryUQY1w
 !
-username cynthia privilege 15 secret 9 $9$TiRK1qK82/Trx3$OeXQozDzct21Qrawm5adJK4/3.Pezgs9BvnmV4nuYg2
+username  privilege 15 secret 9 $9$TiRK1qK82/Trx3$OeXQozDzct21Qrawm5adJK4/3.Pezgs9BvnmV4nuYg2
 aaa new-model
 !
 !
