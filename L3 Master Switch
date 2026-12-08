@@ -1,7 +1,7 @@
 Current configuration : 26442 bytes
 !
-! Last configuration change at 14:20:52 CST Wed Dec 2 2026 by cynthia
-! NVRAM config last updated at 14:21:17 CST Wed Dec 2 2026 by cynthia
+! Last configuration change at 14:20:52 CST Wed Dec 2 2026 by 
+! NVRAM config last updated at 14:21:17 CST Wed Dec 2 2026 by 
 !
 version 16.12
 no service pad
@@ -192,7 +192,7 @@ memory free low-watermark processor 79467
 !
 errdisable recovery cause bpduguard
 errdisable recovery cause psecure-violation
-username cynthia privilege 15 secret 9 $9$yUYx4bTNutaoTU$Hw12vm6IQSzCp4YU/aeimV0kVL19OSnt86vsOMqrycU
+username privilege 15 secret 9 $9$yUYx4bTNutaoTU$Hw12vm6IQSzCp4YU/aeimV0kVL19OSnt86vsOMqrycU
 !
 redundancy
  mode sso
